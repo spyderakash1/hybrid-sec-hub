@@ -1,0 +1,7 @@
+asset_name,environment,cve_id,cvss_score,product,owner
+gw-edge-01,Hybrid-Edge,CVE-2024-3400,10.0,PAN-OS GlobalProtect,NetSec
+vpn-portal-02,Hybrid-Edge,CVE-2023-46805,8.2,Ivanti Connect Secure,NetSec
+app-log-04,SaaS-Bridge,CVE-2021-44228,10.0,Apache Log4j,AppSec
+web-static-01,Cloud-DMZ,CVE-2024-0001,5.3,Internal Web Component,Web-Team
+db-report-03,On-Prem,CVE-2023-38831,7.8,WinRAR Utility,IT-Ops
+filesvr-02,On-Prem,CVE-2022-99999,6.5,Legacy File Service,IT-Ops

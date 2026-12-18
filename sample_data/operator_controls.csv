@@ -1,0 +1,5 @@
+operator_name,service_type,mfa_enforced,encryption_at_rest,tls_1_2_plus,central_logging,patch_sla_days,last_audit_verified
+Operator-Alpha,Online Gaming SaaS,Yes,Yes,Yes,Yes,14,Yes
+Operator-Beta,Payment Gateway,Yes,Yes,Yes,No,30,No
+Operator-Gamma,VLT Telemetry Bridge,No,Yes,No,No,60,No
+Operator-Delta,Player Identity Portal,Yes,Yes,Yes,Yes,7,Yes

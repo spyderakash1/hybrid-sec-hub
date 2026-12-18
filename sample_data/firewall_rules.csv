@@ -1,0 +1,9 @@
+rule_id,zone,source,destination,port,protocol,action,logging_enabled,owner
+FW-001,Edge-DMZ,0.0.0.0/0,10.10.2.15,22,TCP,ALLOW,false,IT-Ops
+FW-002,Edge-DMZ,0.0.0.0/0,10.10.2.20,3389,TCP,ALLOW,true,Vendor-Support
+FW-003,Edge-DMZ,0.0.0.0/0,10.10.5.10,443,TCP,ALLOW,true,Web-Team
+FW-004,Internal-Hybrid,10.10.0.0/16,10.20.0.0/16,445,TCP,ALLOW,false,Corp-Net
+FW-005,Cloud-VNet,any,any,any,ANY,ALLOW,false,Temp-Migration
+FW-006,Edge-DMZ,198.51.100.14/32,10.10.2.15,22,TCP,ALLOW,true,NetSec
+FW-007,Edge-DMZ,0.0.0.0/0,10.10.8.12,1433,TCP,ALLOW,true,Legacy-App
+FW-008,Internal-Hybrid,10.10.1.0/24,10.10.9.5,5432,TCP,ALLOW,true,Data-Team
