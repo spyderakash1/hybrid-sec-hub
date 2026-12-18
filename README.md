@@ -2,7 +2,7 @@
 
 A local-first cybersecurity triage dashboard built for lean security teams managing hybrid networks, SaaS/third-party operators, and executive reporting.
 
-**Live Demo:** [Launch on Streamlit Cloud](YOUR_APP_URL)
+**Live Demo:** [Launch on Streamlit Cloud](https://hybrid-sec-app.streamlit.app/)
 
 ## Key Capabilities
 - **Firewall & Hybrid Exposure Auditor:** Flags public `0.0.0.0/0` exposure on sensitive ports (`22`, `3389`, `445`, `1433`, `5432`), `Any/Any` rules, and disabled logging.
